@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm border">
+  <div class="container-fluid py-5 text-center">
+    <h1 class="display-5 fw-bold">Welcome to Our Dashboard</h1>
+    <p class="col-md-12 fs-4 text-muted">Ami Bootstrap 5.3 diye sundor kore structure-ti toiri korechi.</p>
+    <a href="{% url 'sign_uppage' %}" class="btn btn-primary btn-lg">Get Started</a>
+  </div>
+</div>
+{% endblock %}
